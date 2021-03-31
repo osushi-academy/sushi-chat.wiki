@@ -1,33 +1,9 @@
-## コメントの送受信
-### コメントを投稿する（`POST_COMMENT`）
-  - Client to Sever 
-
-#### メッセージの場合
+## モデル
+### ChatItemモデル
+#### Messageモデル
 ```ts
-{
-  "type": "message"              // コメントタイプ
-  "id": string                   // フロントで生成したID
-  "content": string              // コメントの中身
-}
-```
-
-#### リアクションの場合
-```ts
-{
-  "type": "reaction"             // コメントタイプ
-  "id": string                   // フロントで生成したID
-  "reaction_to_id": string       // リアクションを送るメッセージのID
-}
-```
-
-
-### コメントを配信する（`PUB_COMMENT`）
- - Server to Client
-
-#### メッセージの場合
-```ts
-{
-  "id": string                   // フロントで生成したID
+type Message = {
+  "id": string                   // アイテムID
   "type": "message"              // コメントタイプ
   "icon_id": string              // アイコンID 
   "timestamp": number            // 経過時間のタイムスタンプ
@@ -35,10 +11,10 @@
 }
 ```
 
-#### リアクションの場合
+#### Reactionモデル
 ```ts
-{
-  "id": string                   // フロントで生成したID
+type Reaction = {
+  "id": string                   // アイテムID
   "type": "reaction"             // コメントタイプ
   "icon_id": string              // アイコンID 
   "timestamp": number            // 経過時間のタイムスタンプ
@@ -49,16 +25,104 @@
 }
 ```
 
+#### ChatItemモデル
+```ts
+type ChatItem = Message | Reaction
+```
+
+### Topicモデル
+```ts
+type Topic = {
+  "id": string
+  "content": string
+  "description": string
+}
+```
+
+## コメントの送受信
+### コメントを投稿する（`POST_CHAT_ITEM`）
+#### メッセージの場合
+Client to Sever 
+```ts
+{
+  "type": "message"              // アイテムタイプ
+  "id": string                   // フロントで生成したアイテムID
+  "content": string              // コメントの中身
+}
+```
+
+#### リアクションの場合
+Client to Sever 
+```ts
+{
+  "type": "reaction"             // アイテムタイプ
+  "id": string                   // フロントで生成したアイテムID
+  "reaction_to_id": string       // リアクションを送るメッセージのID
+}
+```
+
+### コメントを配信する（`PUB_CHAT_ITEM`）
+ - Server to Client
+
+#### メッセージの場合
+```ts
+Message
+```
+
+#### リアクションの場合
+```ts
+Reaction
+```
+
 ## 入力中の表示
-### 入力開始を伝える（`START_INPUT`）
+### 入力開始を伝える（`START_EDIT`）
 Client to Server
 ```ts
 {<empty>}
 ```
 
-### 入力終了を伝える（`END_INPUT`）
+### 入力終了を伝える（`END_EDIT`）
 Client to Server
 ```ts
 {<empty>}
 ```
+
+## ルーム参加時
+### ルームの参加を伝える（`ENTER_ROOM`）
+Client to Server
+
+[request]
+```ts
+{
+  "icon_id": string
+}
+```
+
+[response]
+```ts
+{
+  "comments": Message[]
+  "editing_users": User[]
+  "topics": Topic[]
+}
+```
+
+## ルームを建てる
+### ルームを立てる
+Client to Server
+[request]
+```ts
+{
+  "id": string
+  "topics": Topics[]
+}
+```
+
+[response]
+```ts
+{
+  "id": string
+}
+```
+
 
