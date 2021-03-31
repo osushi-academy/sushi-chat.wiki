@@ -1,1 +1,9 @@
-Welcome to the sushi-chat wiki!
+# Githubの運用フロー
+### レビュー
+フロント・サーバーともに1人以上のapproveでマージ。基本的にレビュワーがマージする。
+
+### ブランチ名
+`/{ユーザー名}/{front or server}/xxxxx`
+
+### デプロイ（フロントエンド）
+`main`ブランチは自動デプロイされる（はず）
