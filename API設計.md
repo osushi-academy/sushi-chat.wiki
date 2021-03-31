@@ -49,6 +49,16 @@
 }
 ```
 
+## 入力中の表示
+### 入力開始を伝える（`START_INPUT`）
+Client to Server
+```ts
+{<empty>}
+```
 
-
+### 入力終了を伝える（`END_INPUT`）
+Client to Server
+```ts
+{<empty>}
+```
 
