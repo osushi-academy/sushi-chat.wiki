@@ -18,7 +18,7 @@ type Reaction = {
   "type": "reaction"             // コメントタイプ
   "icon_id": string              // アイコンID 
   "timestamp": number            // 経過時間のタイムスタンプ
-  "reaction": {
+  "target": {
      "id": string                // リアクションを行なった対象のメッセージID
      "content": string           // リアクションを行なった対象のメッセージの内容
    }
