@@ -69,6 +69,7 @@ Client to Sever
  - Server to Client
 
 ```ts
+// 入力開始アクション
 type InsertEditingAction = {
   type: "nsert-editing",
   content: {
@@ -77,6 +78,7 @@ type InsertEditingAction = {
   }
 }
 
+// 入力中断アクション
 type RemoveEditingAction = {
   type: "remove-editing"
   content: {
@@ -84,11 +86,13 @@ type RemoveEditingAction = {
   }
 }
 
+// 入力完了&チャット送信アクション
 type ConfirmToSendAction = {
   type: "confirm-to-send",
   content: ChatItem
 }
 
+// チャット送信アクション（何らかの理由で入力中イベントが送信されていない状態でチャットが送信された場合）
 type InsertChatItemAction = {
   type: "insert-chatitem",
   content: ChatItem
