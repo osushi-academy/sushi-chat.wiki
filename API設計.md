@@ -82,13 +82,19 @@ Reaction
 ### 入力開始を伝える（`START_EDIT`）
 Client to Server
 ```ts
-{<empty>}
+{
+  "id": string        // フロントで生成したアイテムID
+  "topic_id": string  // トピックID
+}
 ```
 
 ### 入力終了を伝える（`END_EDIT`）
 Client to Server
 ```ts
-{<empty>}
+{
+  "id": string        // フロントで生成したアイテムID
+  "topic_id": string  // トピックID
+}
 ```
 
 ## ルーム参加時
