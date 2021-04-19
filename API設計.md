@@ -68,15 +68,12 @@ Client to Sever
 ### コメントを配信する（`PUB_CHAT_ITEM`）
  - Server to Client
 
-#### メッセージの場合
 ```ts
-Message
+{
+  chat_items: (Message | Reaction)[]
+}
 ```
 
-#### リアクションの場合
-```ts
-Reaction
-```
 
 ## 入力中の表示
 ### 入力開始を伝える（`START_EDIT`）
