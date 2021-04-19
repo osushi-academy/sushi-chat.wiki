@@ -69,8 +69,35 @@ Client to Sever
  - Server to Client
 
 ```ts
+type InsertEditingAction = {
+  type: "nsert-editing",
+  content: {
+    "id": string,
+    "topic_id": string
+  }
+}
+
+type RemoveEditingAction = {
+  type: "remove-editing"
+  content: {
+    "id": string
+  }
+}
+
+type ConfirmToSendAction = {
+  type: "confirm-to-send",
+  content: ChatItem
+}
+
+type InsertChatItemAction = {
+  type: "insert-chatitem",
+  content: ChatItem
+}
+```
+
+```ts
 {
-  chat_items: ChatItem[]
+  actions: (InsertEditingAction | RemoveEditingAction | ConfirmToSendAction | InsertChatItemAction)[]
 }
 ```
 
