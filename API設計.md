@@ -36,7 +36,7 @@ type ChatItem = Message | Reaction
 ```ts
 type Topic = {
   "id": string
-  "content": string
+  "title": string
   "description": string
 }
 ```
