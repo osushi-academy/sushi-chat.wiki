@@ -97,7 +97,9 @@ type InsertChatItemAction = {
 
 ```ts
 {
-  actions: (InsertEditingAction | RemoveEditingAction | ConfirmToSendAction | InsertChatItemAction)[]
+  actions: {
+    [topic_id]: (InsertEditingAction | RemoveEditingAction | ConfirmToSendAction | InsertChatItemAction)[]
+  }
 }
 ```
 
