@@ -118,7 +118,7 @@ Client to Server
 ```
 
 ## ルームを建てる
-### ルームを立てる
+### ルームを立てる （`BUILD_ROOM`）
 Client to Server
 [request]
 ```ts
