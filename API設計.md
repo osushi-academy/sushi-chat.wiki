@@ -4,6 +4,7 @@
 ```ts
 type Message = {
   "id": string                   // アイテムID
+  "topic_id": string             // トピックID
   "type": "message"              // コメントタイプ
   "icon_id": string              // アイコンID 
   "timestamp": number            // 経過時間のタイムスタンプ
@@ -15,6 +16,7 @@ type Message = {
 ```ts
 type Reaction = {
   "id": string                   // アイテムID
+  "topic_id": string             // トピックID
   "type": "reaction"             // コメントタイプ
   "icon_id": string              // アイコンID 
   "timestamp": number            // 経過時間のタイムスタンプ
