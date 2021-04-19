@@ -49,6 +49,7 @@ Client to Sever
 {
   "type": "message"              // アイテムタイプ
   "id": string                   // フロントで生成したアイテムID
+  "topic_id": string             // トピックID
   "content": string              // コメントの中身
 }
 ```
@@ -59,6 +60,7 @@ Client to Sever
 {
   "type": "reaction"             // アイテムタイプ
   "id": string                   // フロントで生成したアイテムID
+  "topic_id": string             // トピックID
   "reaction_to_id": string       // リアクションを送るメッセージのID
 }
 ```
