@@ -70,7 +70,7 @@ Client to Sever
 
 ```ts
 {
-  chat_items: (Message | Reaction)[]
+  chat_items: ChatItem[]
 }
 ```
 
