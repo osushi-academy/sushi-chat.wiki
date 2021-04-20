@@ -9,6 +9,7 @@ type Message = {
   "icon_id": string              // アイコンID 
   "timestamp": number            // 経過時間のタイムスタンプ
   "content": string              // メッセージの内容
+　"is_question": boolean         // 質問コメントかどうか
 }
 ```
 
