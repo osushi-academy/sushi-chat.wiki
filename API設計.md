@@ -72,10 +72,11 @@ Client to Sever
 ```ts
 // 入力開始アクション
 type InsertEditingAction = {
-  type: "nsert-editing",
+  type: "insert-editing",
   content: {
-    "id": string,
-    "topic_id": string
+    id: string,
+    topic_id: string
+    icon_id: string
   }
 }
 
@@ -102,9 +103,8 @@ type InsertChatItemAction = {
 
 ```ts
 {
-  actions: {
-    [topic_id]: (InsertEditingAction | RemoveEditingAction | ConfirmToSendAction | InsertChatItemAction)[]
-  }
+  topic_id: string
+  action: InsertEditingAction | RemoveEditingAction | ConfirmToSendAction | InsertChatItemAction
 }
 ```
 
