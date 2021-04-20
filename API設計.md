@@ -135,6 +135,7 @@ Client to Server
 [request]
 ```ts
 {
+  "room_id": string
   "icon_id": string
 }
 ```
