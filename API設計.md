@@ -146,6 +146,7 @@ Client to Server
   "comments": Message[]
   "editing_users": User[]
   "topics": Topic[]
+  "active_user_count": number
 }
 ```
 
