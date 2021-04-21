@@ -144,7 +144,7 @@ Client to Server
 [response]
 ```ts
 {
-  "comments": Message[]
+  "chatItems": Message[]
   "editing_users": User[]
   "topics": Topic[]
   "active_user_count": number
