@@ -160,6 +160,15 @@ Server to Client
 }
 ```
 
+### ユーザーの退室を配信する（`PUB_LEAVE_ROOM`）
+Server to Client
+```ts
+{
+  iconId: number
+  activeUserCount: number
+}
+```
+
 ## スタンプ
 ### スタンプを送信する（`POST_STAMP`）
 ```ts
