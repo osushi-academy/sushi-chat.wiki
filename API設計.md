@@ -151,6 +151,19 @@ Client to Server
 }
 ```
 
+## スタンプ
+### スタンプを送信する（`POST_STAMP`）
+```ts
+{<empty>}
+```
+
+### スタンプを配信する（`PUB_STAMP`）
+```ts
+{
+  count: number
+}
+```
+
 ## ルームを建てる
 ### ルームを立てる （`BUILD_ROOM`）
 Client to Server
