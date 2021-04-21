@@ -86,6 +86,7 @@ type RemoveEditingAction = {
   type: "remove-editing"
   content: {
     "id": string
+    "topic_id": string
   }
 }
 
