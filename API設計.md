@@ -151,6 +151,14 @@ Client to Server
 }
 ```
 
+### 新規ユーザーの入室を配信する（`PUB_ENTER_ROOM`）
+Server to Client
+```ts
+{
+  iconId: number
+}
+```
+
 ## スタンプ
 ### スタンプを送信する（`POST_STAMP`）
 ```ts
