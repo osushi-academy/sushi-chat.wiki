@@ -52,6 +52,7 @@ Client to Sever
   "id": string                   // フロントで生成したアイテムID
   "topic_id": string             // トピックID
   "content": string              // コメントの中身
+  "isQuestion": boolean
 }
 ```
 
