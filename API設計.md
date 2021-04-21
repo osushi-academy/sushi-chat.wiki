@@ -156,6 +156,7 @@ Server to Client
 ```ts
 {
   iconId: number
+  activeUserCount: number
 }
 ```
 
