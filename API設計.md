@@ -145,7 +145,7 @@ Client to Server
 ```ts
 {
   "chatItems": Message[]
-  "editing_users": User[]
+  "editing_users": { id: number, iconId: number }[]
   "topics": Topic[]
   "active_user_count": number
 }
